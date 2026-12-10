@@ -1,0 +1,12 @@
+# Visual Studio / ASP.NET Web Forms
+.vs/
+PrecompiledWeb/
+bin/
+obj/
+*.user
+*.suo
+*.cache
+*.log
+*.bak
+Thumbs.db
+Desktop.ini
